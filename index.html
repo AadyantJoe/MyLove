@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>A question for you</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=DM+Sans:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Manrope:wght@500;700&display=swap">
 <style>
 :root{
   --bg:#fff0f3; --bg2:#ffd3de; --ink:#3a0f24; --muted:#8a4a62;
@@ -28,7 +28,7 @@ html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
 body{
   margin:0;height:100%;min-height:100%;overflow:hidden;
   background:radial-gradient(120% 90% at 50% 0%,var(--bg2),var(--bg) 70%);
-  color:var(--ink);font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);font-family:Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 main{height:100%;display:grid;place-items:center;padding:20px;text-align:center}
 .card{
@@ -40,7 +40,7 @@ main{height:100%;display:grid;place-items:center;padding:20px;text-align:center}
 .heart{width:84px;height:84px;margin:0 auto 8px;display:block;animation:beat 1.4s ease-in-out infinite;transform-origin:center}
 @keyframes beat{0%,100%{transform:scale(1)}14%{transform:scale(1.14)}28%{transform:scale(1)}42%{transform:scale(1.1)}}
 h1{
-  font-family:Fraunces,Georgia,"Times New Roman",serif;font-weight:600;
+  font-family:"Playfair Display",Georgia,"Times New Roman",serif;font-weight:700;
   font-size:clamp(2.2rem,8vw,3.4rem);line-height:1.05;margin:8px 0 10px;letter-spacing:-.01em;
 }
 .sub{margin:0 auto 26px;max-width:34ch;color:var(--muted);font-size:1.05rem;line-height:1.5}
@@ -78,7 +78,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
   <section class="card" id="card">
     <div class="ask">
       <svg class="heart" viewBox="0 0 100 90" aria-hidden="true"><path d="M50 86C20 62 4 46 4 28 4 14 15 4 28 4c9 0 17 5 22 13C55 9 63 4 72 4c13 0 24 10 24 24 0 18-16 34-46 58z" fill="var(--rose)"/></svg>
-      <h1 id="title">Will you be mine?</h1>
+      <h1 id="title">Ты будешь моей?</h1>
       <p class="sub" id="sub">I made this page just for you. Take your time answering.</p>
       <div class="row" id="row">
         <button id="yes" type="button">Yes</button>
