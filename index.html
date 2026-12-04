@@ -79,17 +79,17 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
     <div class="ask">
       <svg class="heart" viewBox="0 0 100 90" aria-hidden="true"><path d="M50 86C20 62 4 46 4 28 4 14 15 4 28 4c9 0 17 5 22 13C55 9 63 4 72 4c13 0 24 10 24 24 0 18-16 34-46 58z" fill="var(--rose)"/></svg>
       <h1 id="title">Ты будешь моей?</h1>
-      <p class="sub" id="sub">I made this page just for you. Take your time answering.</p>
+      <p class="sub" id="sub">Яна</p>
       <div class="row" id="row">
-        <button id="yes" type="button">Yes</button>
-        <button id="no" type="button">No</button>
+        <button id="yes" type="button">Да</button>
+        <button id="no" type="button">Нет</button>
       </div>
       <p class="hint" id="hint" aria-live="polite"></p>
     </div>
     <div class="done" role="status">
       <svg class="heart" viewBox="0 0 100 90" aria-hidden="true"><path d="M50 86C20 62 4 46 4 28 4 14 15 4 28 4c9 0 17 5 22 13C55 9 63 4 72 4c13 0 24 10 24 24 0 18-16 34-46 58z" fill="var(--rose)"/></svg>
       <h1 id="doneTitle">You said yes!</h1>
-      <p id="doneMsg">You just made me the happiest person alive.</p>
+      <p id="doneMsg">Ты только что сделал меня самым счастливым человеком на свете.</p>
     </div>
   </section>
 </main>
@@ -97,21 +97,21 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 // ---- Edit these three lines to make it yours ----
 var HER_NAME = "";            // e.g. "Anna" (leave empty to skip the name)
 var FROM_NAME = "";           // e.g. "Raj" (leave empty to skip the signature)
-var FINAL_MESSAGE = "You just made me the happiest person alive.";
+var FINAL_MESSAGE = "Ты только что сделал меня самым счастливым человеком на свете.";
 // -------------------------------------------------
 
 var $ = function(id){ return document.getElementById(id); };
 var yes = $("yes"), no = $("no"), hint = $("hint"), card = $("card");
 var dodges = 0;
 var lines = [
-  "Nice try.",
-  "Are you sure?",
-  "Look at the Yes button. It’s so hopeful.",
-  "The No button is feeling shy.",
-  "Think about it once more.",
-  "That button doesn’t work. It’s broken.",
-  "Okay, the Yes button is getting bigger.",
-  "There’s only one right answer here."
+  "Неплохая попытка.",
+  "Ты уверена, любимая?",
+  "Посмотрите на кнопку «Да». Она такая полная надежды.",
+  "Кнопка «Нет» стесняется.",
+  "Подумайте об этом ещё раз.",
+  "Эта кнопка не работает. Она сломана.",
+  "Так, кнопка «Да» становится больше.",
+  "Здесь есть только один правильный ответ."
 ];
 
 if (HER_NAME) $("title").textContent = "Will you be mine, " + HER_NAME + "?";
